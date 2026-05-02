@@ -453,8 +453,12 @@
     "PreviousQuestTitles": [
       "For Whom the Verse Is Sung"
     ],
-    "NextQuestIds": [],
-    "NextQuestTitles": [],
+    "NextQuestIds": [
+      71015
+    ],
+    "NextQuestTitles": [
+      "The Hollow Promise"
+    ],
     "StarterNpc": "Bakool Ja Ja",
     "StarterNpcLocation": {
       "RowId": 11828118,
@@ -494,6 +498,150 @@
         {
           "ItemId": 48197,
           "ItemName": "Vana\u0027diel March #2 Orchestrion Roll",
+          "Count": 1
+        }
+      ],
+      "OptionalItems": [],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 71015,
+    "QuestTitle": "The Hollow Promise",
+    "PreviousQuestIds": [
+      70865
+    ],
+    "PreviousQuestTitles": [
+      "Apocalypse Nigh"
+    ],
+    "NextQuestIds": [
+      71016
+    ],
+    "NextQuestTitles": [
+      "Distant Promises"
+    ],
+    "StarterNpc": "Landsguard messenger",
+    "StarterNpcLocation": {
+      "RowId": 12050622,
+      "X": 141.308,
+      "Y": 42,
+      "Z": -351.944,
+      "Yaw": -1.59397,
+      "Radius": 1,
+      "MapId": 855,
+      "TerritoryId": 1185
+    },
+    "FinishNpc": "Alxaal",
+    "Expansion": "Dawntrail",
+    "JournalGenre": {
+      "Id": 33,
+      "JournalCategory": {
+        "Id": 31,
+        "Name": "Chronicles of a New Era - Echoes of Vana\u0027diel"
+      },
+      "Name": "Echoes of Vana\u0027diel"
+    },
+    "SortKey": 190,
+    "IsRepeatable": false,
+    "EventIcon": 8,
+    "Icon": 112661,
+    "JobLevel": 100,
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 0,
+      "Gil": 6000,
+      "Catalysts": [],
+      "Items": [],
+      "OptionalItems": [],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 71016,
+    "QuestTitle": "Distant Promises",
+    "PreviousQuestIds": [
+      71015
+    ],
+    "PreviousQuestTitles": [
+      "The Hollow Promise"
+    ],
+    "NextQuestIds": [],
+    "NextQuestTitles": [],
+    "StarterNpc": "Alxaal",
+    "StarterNpcLocation": {
+      "RowId": 12483249,
+      "X": -2.82938,
+      "Y": 42,
+      "Z": 1.78933,
+      "Yaw": 0.0254493,
+      "Radius": 1,
+      "MapId": 955,
+      "TerritoryId": 1265
+    },
+    "FinishNpc": "Miilal Ja",
+    "Expansion": "Dawntrail",
+    "JournalGenre": {
+      "Id": 33,
+      "JournalCategory": {
+        "Id": 31,
+        "Name": "Chronicles of a New Era - Echoes of Vana\u0027diel"
+      },
+      "Name": "Echoes of Vana\u0027diel"
+    },
+    "SortKey": 200,
+    "IsRepeatable": false,
+    "EventIcon": 8,
+    "Icon": 101492,
+    "JobLevel": 100,
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 0,
+      "Gil": 7000,
+      "Catalysts": [],
+      "Items": [
+        {
+          "ItemId": 52345,
+          "ItemName": "Fifth Ode: A Time for Prayer Orchestrion Roll",
+          "Count": 1
+        },
+        {
+          "ItemId": 52346,
+          "ItemName": "Happily Ever After Orchestrion Roll",
+          "Count": 1
+        },
+        {
+          "ItemId": 52347,
+          "ItemName": "One Last Time Orchestrion Roll",
+          "Count": 1
+        },
+        {
+          "ItemId": 52349,
+          "ItemName": "Main Theme from FINAL FANTASY XI Orchestrion Roll",
+          "Count": 1
+        },
+        {
+          "ItemId": 51993,
+          "ItemName": "Echoes of Vana\u0027diel Framer\u0027s Kit",
           "Count": 1
         }
       ],

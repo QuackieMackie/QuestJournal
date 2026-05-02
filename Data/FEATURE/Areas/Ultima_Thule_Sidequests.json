@@ -24,7 +24,7 @@
     "FinishNpc": "Kohm Noskh",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -36,7 +36,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -81,7 +81,7 @@
     "FinishNpc": "Kohl Ahleh",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -93,7 +93,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -138,7 +138,7 @@
     "FinishNpc": "overwrought dragon",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -150,7 +150,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -201,7 +201,7 @@
     "FinishNpc": "Seih Loskh",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -213,7 +213,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -258,7 +258,7 @@
     "FinishNpc": "Nesh Ohr",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -270,7 +270,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -321,7 +321,7 @@
     "FinishNpc": "thinking Ea",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -333,7 +333,7 @@
     "EventIcon": 8,
     "Icon": 0,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -342,27 +342,14 @@
       "Exp": 190575,
       "Gil": 735,
       "Catalysts": [],
-      "Items": [],
-      "OptionalItems": [
+      "Items": [
         {
-          "ItemId": 5784,
-          "ItemName": "Deepwood Green Dye",
-          "Count": 2,
-          "IsHq": false
-        },
-        {
-          "ItemId": 5785,
-          "ItemName": "Celeste Green Dye",
-          "Count": 2,
-          "IsHq": false
-        },
-        {
-          "ItemId": 5773,
-          "ItemName": "Lime Green Dye",
-          "Count": 2,
-          "IsHq": false
+          "ItemId": 52254,
+          "ItemName": "Standard Spectrum Dye",
+          "Count": 2
         }
       ],
+      "OptionalItems": [],
       "GeneralActions": [],
       "OtherReward": {
         "Id": 2,
@@ -401,7 +388,7 @@
     "FinishNpc": "Row-rooth",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -413,7 +400,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -458,7 +445,7 @@
     "FinishNpc": "Jaw-jaadg",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -470,7 +457,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -515,7 +502,7 @@
     "FinishNpc": "Ceh-ceeth",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -527,7 +514,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -572,7 +559,7 @@
     "FinishNpc": "Noh-nookh",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -584,7 +571,7 @@
     "EventIcon": 8,
     "Icon": 0,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -633,7 +620,7 @@
     "FinishNpc": "yearning Ea",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -645,7 +632,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -690,7 +677,7 @@
     "FinishNpc": "Sehth Toskh",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -702,7 +689,7 @@
     "EventIcon": 1,
     "Icon": 101150,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -747,7 +734,7 @@
     "FinishNpc": "old wyrm",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -759,7 +746,7 @@
     "EventIcon": 1,
     "Icon": 101150,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -804,7 +791,7 @@
     "FinishNpc": "stoic consort",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -816,7 +803,7 @@
     "EventIcon": 1,
     "Icon": 101150,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -861,7 +848,7 @@
     "FinishNpc": "Boph-bookh",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -873,7 +860,7 @@
     "EventIcon": 1,
     "Icon": 101151,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -918,7 +905,7 @@
     "FinishNpc": "envious Ea",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -930,7 +917,7 @@
     "EventIcon": 1,
     "Icon": 101151,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -975,7 +962,7 @@
     "FinishNpc": "anxious Ea",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -987,7 +974,7 @@
     "EventIcon": 1,
     "Icon": 101151,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -996,21 +983,14 @@
       "Exp": 190575,
       "Gil": 935,
       "Catalysts": [],
-      "Items": [],
-      "OptionalItems": [
+      "Items": [
         {
-          "ItemId": 5729,
-          "ItemName": "Snow White Dye",
-          "Count": 2,
-          "IsHq": false
-        },
-        {
-          "ItemId": 5734,
-          "ItemName": "Soot Black Dye",
-          "Count": 2,
-          "IsHq": false
+          "ItemId": 52254,
+          "ItemName": "Standard Spectrum Dye",
+          "Count": 2
         }
       ],
+      "OptionalItems": [],
       "GeneralActions": [],
       "InstanceContentUnlock": [],
       "ReputationReward": {
@@ -1045,7 +1025,7 @@
     "FinishNpc": "N-4486",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -1057,7 +1037,7 @@
     "EventIcon": 8,
     "Icon": 101152,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -1106,7 +1086,7 @@
     "FinishNpc": "inquisitive Omicron",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -1118,7 +1098,7 @@
     "EventIcon": 8,
     "Icon": 101152,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -1167,7 +1147,7 @@
     "FinishNpc": "Omicron guard",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 146,
+      "Id": 147,
       "JournalCategory": {
         "Id": 82,
         "Name": "Ultima Thule Sidequests"
@@ -1179,7 +1159,7 @@
     "EventIcon": 1,
     "Icon": 101152,
     "JobLevel": 80,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"

@@ -28,7 +28,7 @@
     "FinishNpc": "Shallow Moor",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 107,
+      "Id": 108,
       "JournalCategory": {
         "Id": 57,
         "Name": "Records of Unusual Endeavors"
@@ -85,7 +85,7 @@
     "FinishNpc": "Kokoshu",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 107,
+      "Id": 108,
       "JournalCategory": {
         "Id": 57,
         "Name": "Records of Unusual Endeavors"
@@ -152,7 +152,7 @@
     "FinishNpc": "Shallow Moor",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 107,
+      "Id": 108,
       "JournalCategory": {
         "Id": 57,
         "Name": "Records of Unusual Endeavors"
@@ -209,7 +209,7 @@
     "FinishNpc": "Tsubaki",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 107,
+      "Id": 108,
       "JournalCategory": {
         "Id": 57,
         "Name": "Records of Unusual Endeavors"
@@ -278,7 +278,7 @@
     "FinishNpc": "Shallow Moor",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 107,
+      "Id": 108,
       "JournalCategory": {
         "Id": 57,
         "Name": "Records of Unusual Endeavors"
@@ -335,7 +335,7 @@
     "FinishNpc": "Kalika",
     "Expansion": "Endwalker",
     "JournalGenre": {
-      "Id": 107,
+      "Id": 108,
       "JournalCategory": {
         "Id": 57,
         "Name": "Records of Unusual Endeavors"
@@ -360,6 +360,130 @@
         {
           "ItemId": 36057,
           "ItemName": "Coconut Cod Chowder",
+          "Count": 3
+        }
+      ],
+      "OptionalItems": [],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 70977,
+    "QuestTitle": "A Spellbinding Read",
+    "PreviousQuestIds": [
+      70187
+    ],
+    "PreviousQuestTitles": [
+      "An Odd Job"
+    ],
+    "NextQuestIds": [
+      70978
+    ],
+    "NextQuestTitles": [
+      "Starting a New Chapter"
+    ],
+    "StarterNpc": "Shallow Moor",
+    "StarterNpcLocation": {
+      "RowId": 9323366,
+      "X": 41.0315,
+      "Y": -15.647,
+      "Z": 107.805,
+      "Yaw": -0.609873,
+      "Radius": 1,
+      "MapId": 693,
+      "TerritoryId": 962
+    },
+    "FinishNpc": "Shallow Moor",
+    "Expansion": "Dawntrail",
+    "JournalGenre": {
+      "Id": 108,
+      "JournalCategory": {
+        "Id": 57,
+        "Name": "Records of Unusual Endeavors"
+      },
+      "Name": "Variant Dungeons"
+    },
+    "SortKey": 401,
+    "IsRepeatable": false,
+    "EventIcon": 8,
+    "Icon": 101471,
+    "JobLevel": 90,
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 0,
+      "Gil": 5227,
+      "Catalysts": [],
+      "Items": [],
+      "OptionalItems": [],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 70978,
+    "QuestTitle": "Starting a New Chapter",
+    "PreviousQuestIds": [
+      70977
+    ],
+    "PreviousQuestTitles": [
+      "A Spellbinding Read"
+    ],
+    "NextQuestIds": [],
+    "NextQuestTitles": [],
+    "StarterNpc": "Fyrgeim",
+    "StarterNpcLocation": {
+      "RowId": 12154602,
+      "X": 176.615,
+      "Y": 4.58709,
+      "Z": -7.25093,
+      "Yaw": -0.58574,
+      "Radius": 1,
+      "MapId": 693,
+      "TerritoryId": 962
+    },
+    "FinishNpc": "Fyrgeim",
+    "Expansion": "Dawntrail",
+    "JournalGenre": {
+      "Id": 108,
+      "JournalCategory": {
+        "Id": 57,
+        "Name": "Records of Unusual Endeavors"
+      },
+      "Name": "Variant Dungeons"
+    },
+    "SortKey": 410,
+    "IsRepeatable": false,
+    "EventIcon": 1,
+    "Icon": 0,
+    "JobLevel": 90,
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 0,
+      "Gil": 829,
+      "Catalysts": [],
+      "Items": [
+        {
+          "ItemId": 36055,
+          "ItemName": "Philosopher\u0027s Sandwich",
           "Count": 3
         }
       ],

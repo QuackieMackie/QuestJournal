@@ -30,7 +30,7 @@
     "FinishNpc": "Nashu Mhakaracca",
     "Expansion": "Dawntrail",
     "JournalGenre": {
-      "Id": 86,
+      "Id": 87,
       "JournalCategory": {
         "Id": 55,
         "Name": "Hildibrand Sidequests"
@@ -42,7 +42,7 @@
     "EventIcon": 1,
     "Icon": 101374,
     "JobLevel": 100,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -91,7 +91,7 @@
     "FinishNpc": "Hardiboiled",
     "Expansion": "Dawntrail",
     "JournalGenre": {
-      "Id": 86,
+      "Id": 87,
       "JournalCategory": {
         "Id": 55,
         "Name": "Hildibrand Sidequests"
@@ -103,7 +103,7 @@
     "EventIcon": 1,
     "Icon": 101397,
     "JobLevel": 100,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -152,7 +152,7 @@
     "FinishNpc": "Hildibrand",
     "Expansion": "Dawntrail",
     "JournalGenre": {
-      "Id": 86,
+      "Id": 87,
       "JournalCategory": {
         "Id": 55,
         "Name": "Hildibrand Sidequests"
@@ -164,7 +164,7 @@
     "EventIcon": 1,
     "Icon": 101398,
     "JobLevel": 100,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -213,7 +213,7 @@
     "FinishNpc": "Nashu Mhakaracca",
     "Expansion": "Dawntrail",
     "JournalGenre": {
-      "Id": 86,
+      "Id": 87,
       "JournalCategory": {
         "Id": 55,
         "Name": "Hildibrand Sidequests"
@@ -225,7 +225,7 @@
     "EventIcon": 1,
     "Icon": 101434,
     "JobLevel": 100,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -254,8 +254,12 @@
     "PreviousQuestTitles": [
       "A Vandal in the Wild"
     ],
-    "NextQuestIds": [],
-    "NextQuestTitles": [],
+    "NextQuestIds": [
+      70982
+    ],
+    "NextQuestTitles": [
+      "A Need for Speed"
+    ],
     "StarterNpc": "Hildibrand",
     "StarterNpcLocation": {
       "RowId": 11861574,
@@ -270,7 +274,7 @@
     "FinishNpc": "Hardiboiled",
     "Expansion": "Dawntrail",
     "JournalGenre": {
-      "Id": 86,
+      "Id": 87,
       "JournalCategory": {
         "Id": 55,
         "Name": "Hildibrand Sidequests"
@@ -282,7 +286,7 @@
     "EventIcon": 1,
     "Icon": 101435,
     "JobLevel": 100,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -290,6 +294,124 @@
     "Rewards": {
       "Exp": 0,
       "Gil": 2383,
+      "Catalysts": [],
+      "Items": [],
+      "OptionalItems": [],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 70982,
+    "QuestTitle": "A Need for Speed",
+    "PreviousQuestIds": [
+      70915
+    ],
+    "PreviousQuestTitles": [
+      "On the Trail of Destruction"
+    ],
+    "NextQuestIds": [
+      70983
+    ],
+    "NextQuestTitles": [
+      "Meteorites and Meteor-wrongs"
+    ],
+    "StarterNpc": "Hardiboiled",
+    "StarterNpcLocation": {
+      "RowId": 11486750,
+      "X": 231.675,
+      "Y": 50.7362,
+      "Z": 210.254,
+      "Yaw": 3.00288,
+      "Radius": 1,
+      "MapId": 856,
+      "TerritoryId": 1186
+    },
+    "FinishNpc": "Hildibrand",
+    "Expansion": "Dawntrail",
+    "JournalGenre": {
+      "Id": 87,
+      "JournalCategory": {
+        "Id": 55,
+        "Name": "Hildibrand Sidequests"
+      },
+      "Name": "Inconceivably Further Hildibrand Adventures"
+    },
+    "SortKey": 650,
+    "IsRepeatable": false,
+    "EventIcon": 1,
+    "Icon": 101460,
+    "JobLevel": 100,
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 0,
+      "Gil": 2549,
+      "Catalysts": [],
+      "Items": [],
+      "OptionalItems": [],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 70983,
+    "QuestTitle": "Meteorites and Meteor-wrongs",
+    "PreviousQuestIds": [
+      70982
+    ],
+    "PreviousQuestTitles": [
+      "A Need for Speed"
+    ],
+    "NextQuestIds": [],
+    "NextQuestTitles": [],
+    "StarterNpc": "Hildibrand",
+    "StarterNpcLocation": {
+      "RowId": 12250325,
+      "X": -222.557,
+      "Y": 0,
+      "Z": 24.8054,
+      "Yaw": 0.423896,
+      "Radius": 1,
+      "MapId": 856,
+      "TerritoryId": 1186
+    },
+    "FinishNpc": "Hardiboiled",
+    "Expansion": "Dawntrail",
+    "JournalGenre": {
+      "Id": 87,
+      "JournalCategory": {
+        "Id": 55,
+        "Name": "Hildibrand Sidequests"
+      },
+      "Name": "Inconceivably Further Hildibrand Adventures"
+    },
+    "SortKey": 660,
+    "IsRepeatable": false,
+    "EventIcon": 1,
+    "Icon": 101461,
+    "JobLevel": 100,
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 0,
+      "Gil": 1883,
       "Catalysts": [],
       "Items": [],
       "OptionalItems": [],
