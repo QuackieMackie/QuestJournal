@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project Sdk="Dalamud.NET.Sdk/15.0.0">
     <PropertyGroup>
-        <Version>1.4.0.0</Version>
+        <!--
+        Versioning scheme: Major.Minor.Patch.Data
+        
+        - Major: Breaking changes (config resets, major redesigns, incompatibility)
+        - Minor: New features or significant improvements
+        - Patch: Bug fixes and small code tweaks
+        - Data: Quest data updates (FFXIV patches, data corrections, content updates)
+        -->
+        <Version>1.4.0.1</Version>
         <PackageProjectUrl>https://github.com/quackiemackie/QuestJournal</PackageProjectUrl>
         <PackageLicenseExpression>AGPL-3.0-or-later</PackageLicenseExpression>
         <IsPackable>false</IsPackable>
