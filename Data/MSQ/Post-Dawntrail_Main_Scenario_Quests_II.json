@@ -602,8 +602,12 @@
     "PreviousQuestTitles": [
       "Where We Call Home"
     ],
-    "NextQuestIds": [],
-    "NextQuestTitles": [],
+    "NextQuestIds": [
+      71006
+    ],
+    "NextQuestTitles": [
+      "In Fate\u0027s Footsteps"
+    ],
     "StarterNpc": "Krile",
     "StarterNpcLocation": {
       "RowId": 12106975,
@@ -646,6 +650,384 @@
           "Count": 1
         }
       ],
+      "OptionalItems": [],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 71006,
+    "QuestTitle": "In Fate\u0027s Footsteps",
+    "PreviousQuestIds": [
+      70970
+    ],
+    "PreviousQuestTitles": [
+      "Into the Mist"
+    ],
+    "NextQuestIds": [
+      71007
+    ],
+    "NextQuestTitles": [
+      "Two Worlds Entwined"
+    ],
+    "StarterNpc": "Krile",
+    "StarterNpcLocation": {
+      "RowId": 12107077,
+      "X": 14.9603,
+      "Y": 38.8036,
+      "Z": -408.743,
+      "Yaw": 2.12955,
+      "Radius": 1,
+      "MapId": 856,
+      "TerritoryId": 1186
+    },
+    "FinishNpc": "Tataru",
+    "Expansion": "Dawntrail",
+    "JournalGenre": {
+      "Id": 15,
+      "JournalCategory": {
+        "Id": 15,
+        "Name": "Post-Dawntrail Main Scenario Quests II"
+      },
+      "Name": "Winter\u0027s Prelude"
+    },
+    "SortKey": 410,
+    "IsRepeatable": false,
+    "EventIcon": 3,
+    "Icon": 101493,
+    "JobLevel": 100,
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 0,
+      "Gil": 2697,
+      "Catalysts": [],
+      "Items": [],
+      "OptionalItems": [
+        {
+          "ItemId": 44183,
+          "ItemName": "Lobster Bisque",
+          "Count": 2,
+          "IsHq": false
+        },
+        {
+          "ItemId": 44178,
+          "ItemName": "Moqueca",
+          "Count": 2,
+          "IsHq": false
+        },
+        {
+          "ItemId": 44181,
+          "ItemName": "Navel Orange Cookies",
+          "Count": 2,
+          "IsHq": false
+        },
+        {
+          "ItemId": 27994,
+          "ItemName": "Nightworld Silver Piece",
+          "Count": 1,
+          "IsHq": false
+        }
+      ],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 71007,
+    "QuestTitle": "Two Worlds Entwined",
+    "PreviousQuestIds": [
+      71006
+    ],
+    "PreviousQuestTitles": [
+      "In Fate\u0027s Footsteps"
+    ],
+    "NextQuestIds": [
+      71008
+    ],
+    "NextQuestTitles": [
+      "A Grave Presentiment"
+    ],
+    "StarterNpc": "G\u0027raha Tia",
+    "StarterNpcLocation": {
+      "RowId": 12492182,
+      "X": -1.15138,
+      "Y": 0,
+      "Z": -0.282785,
+      "Yaw": 0.537018,
+      "Radius": 1,
+      "MapId": 742,
+      "TerritoryId": 987
+    },
+    "FinishNpc": "Jullus",
+    "Expansion": "Dawntrail",
+    "JournalGenre": {
+      "Id": 15,
+      "JournalCategory": {
+        "Id": 15,
+        "Name": "Post-Dawntrail Main Scenario Quests II"
+      },
+      "Name": "Winter\u0027s Prelude"
+    },
+    "SortKey": 411,
+    "IsRepeatable": false,
+    "EventIcon": 3,
+    "Icon": 112657,
+    "JobLevel": 100,
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 0,
+      "Gil": 6779,
+      "Catalysts": [],
+      "Items": [],
+      "OptionalItems": [
+        {
+          "ItemId": 41757,
+          "ItemName": "Piety Materia XI",
+          "Count": 1,
+          "IsHq": false
+        },
+        {
+          "ItemId": 41761,
+          "ItemName": "Battledance Materia XI",
+          "Count": 1,
+          "IsHq": false
+        },
+        {
+          "ItemId": 41768,
+          "ItemName": "Quickarm Materia XI",
+          "Count": 1,
+          "IsHq": false
+        },
+        {
+          "ItemId": 41769,
+          "ItemName": "Quicktongue Materia XI",
+          "Count": 1,
+          "IsHq": false
+        }
+      ],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 71008,
+    "QuestTitle": "A Grave Presentiment",
+    "PreviousQuestIds": [
+      71007
+    ],
+    "PreviousQuestTitles": [
+      "Two Worlds Entwined"
+    ],
+    "NextQuestIds": [
+      71005,
+      71009
+    ],
+    "NextQuestTitles": [
+      "The Wing Spirit Cometh",
+      "A Beacon from Beyond"
+    ],
+    "StarterNpc": "Thancred",
+    "StarterNpcLocation": {
+      "RowId": 12493942,
+      "X": 531.422,
+      "Y": -36.65,
+      "Z": -231.934,
+      "Yaw": 0.226968,
+      "Radius": 1,
+      "MapId": 697,
+      "TerritoryId": 958
+    },
+    "FinishNpc": "Zero",
+    "Expansion": "Dawntrail",
+    "JournalGenre": {
+      "Id": 15,
+      "JournalCategory": {
+        "Id": 15,
+        "Name": "Post-Dawntrail Main Scenario Quests II"
+      },
+      "Name": "Winter\u0027s Prelude"
+    },
+    "SortKey": 412,
+    "IsRepeatable": false,
+    "EventIcon": 3,
+    "Icon": 101494,
+    "JobLevel": 100,
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 0,
+      "Gil": 4725,
+      "Catalysts": [],
+      "Items": [],
+      "OptionalItems": [],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 71009,
+    "QuestTitle": "A Beacon from Beyond",
+    "PreviousQuestIds": [
+      71008
+    ],
+    "PreviousQuestTitles": [
+      "A Grave Presentiment"
+    ],
+    "NextQuestIds": [
+      71010
+    ],
+    "NextQuestTitles": [
+      "Trail to the Heavens"
+    ],
+    "StarterNpc": "Zero",
+    "StarterNpcLocation": {
+      "RowId": 12526591,
+      "X": 28.1264,
+      "Y": 56.6328,
+      "Z": 481.526,
+      "Yaw": 1.64384,
+      "Radius": 1,
+      "MapId": 1232,
+      "TerritoryId": 1162
+    },
+    "FinishNpc": "Livingway",
+    "Expansion": "Dawntrail",
+    "JournalGenre": {
+      "Id": 15,
+      "JournalCategory": {
+        "Id": 15,
+        "Name": "Post-Dawntrail Main Scenario Quests II"
+      },
+      "Name": "Winter\u0027s Prelude"
+    },
+    "SortKey": 413,
+    "IsRepeatable": false,
+    "EventIcon": 3,
+    "Icon": 0,
+    "JobLevel": 100,
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 0,
+      "Gil": 1745,
+      "Catalysts": [],
+      "Items": [],
+      "OptionalItems": [
+        {
+          "ItemId": 44183,
+          "ItemName": "Lobster Bisque",
+          "Count": 2,
+          "IsHq": false
+        },
+        {
+          "ItemId": 44179,
+          "ItemName": "Cinnamon Cream Coffee",
+          "Count": 2,
+          "IsHq": false
+        },
+        {
+          "ItemId": 44177,
+          "ItemName": "Churrasco",
+          "Count": 2,
+          "IsHq": false
+        },
+        {
+          "ItemId": 27994,
+          "ItemName": "Nightworld Silver Piece",
+          "Count": 1,
+          "IsHq": false
+        }
+      ],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 71010,
+    "QuestTitle": "Trail to the Heavens",
+    "PreviousQuestIds": [
+      71009
+    ],
+    "PreviousQuestTitles": [
+      "A Beacon from Beyond"
+    ],
+    "NextQuestIds": [],
+    "NextQuestTitles": [],
+    "StarterNpc": "Alphinaud",
+    "StarterNpcLocation": {
+      "RowId": 12525838,
+      "X": -23.9337,
+      "Y": -47.5425,
+      "Z": -490.266,
+      "Yaw": 1.92118,
+      "Radius": 1,
+      "MapId": 698,
+      "TerritoryId": 959
+    },
+    "FinishNpc": "Tataru",
+    "Expansion": "Dawntrail",
+    "JournalGenre": {
+      "Id": 15,
+      "JournalCategory": {
+        "Id": 15,
+        "Name": "Post-Dawntrail Main Scenario Quests II"
+      },
+      "Name": "Winter\u0027s Prelude"
+    },
+    "SortKey": 414,
+    "IsRepeatable": false,
+    "EventIcon": 3,
+    "Icon": 101495,
+    "JobLevel": 100,
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 0,
+      "Gil": 2611,
+      "Catalysts": [],
+      "Items": [],
       "OptionalItems": [],
       "GeneralActions": [],
       "InstanceContentUnlock": [],

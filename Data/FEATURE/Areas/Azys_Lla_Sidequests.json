@@ -24,7 +24,7 @@
     "FinishNpc": "training node",
     "Expansion": "Heavensward",
     "JournalGenre": {
-      "Id": 122,
+      "Id": 123,
       "JournalCategory": {
         "Id": 67,
         "Name": "Azys Lla Sidequests"
@@ -36,7 +36,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 59,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -81,7 +81,7 @@
     "FinishNpc": "sterilization node",
     "Expansion": "Heavensward",
     "JournalGenre": {
-      "Id": 122,
+      "Id": 123,
       "JournalCategory": {
         "Id": 67,
         "Name": "Azys Lla Sidequests"
@@ -93,7 +93,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 59,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -102,39 +102,14 @@
       "Exp": 13455,
       "Gil": 673,
       "Catalysts": [],
-      "Items": [],
-      "OptionalItems": [
+      "Items": [
         {
-          "ItemId": 5767,
-          "ItemName": "Coeurl Yellow Dye",
-          "Count": 5,
-          "IsHq": false
-        },
-        {
-          "ItemId": 5753,
-          "ItemName": "Aldgoat Brown Dye",
-          "Count": 5,
-          "IsHq": false
-        },
-        {
-          "ItemId": 5772,
-          "ItemName": "Sylph Green Dye",
-          "Count": 5,
-          "IsHq": false
-        },
-        {
-          "ItemId": 5736,
-          "ItemName": "Lilac Purple Dye",
-          "Count": 5,
-          "IsHq": false
-        },
-        {
-          "ItemId": 5780,
-          "ItemName": "Hunter Green Dye",
-          "Count": 5,
-          "IsHq": false
+          "ItemId": 52254,
+          "ItemName": "Standard Spectrum Dye",
+          "Count": 5
         }
       ],
+      "OptionalItems": [],
       "GeneralActions": [],
       "InstanceContentUnlock": [],
       "ReputationReward": {
@@ -169,7 +144,7 @@
     "FinishNpc": "safeguard node",
     "Expansion": "Heavensward",
     "JournalGenre": {
-      "Id": 122,
+      "Id": 123,
       "JournalCategory": {
         "Id": 67,
         "Name": "Azys Lla Sidequests"
@@ -181,7 +156,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 59,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -251,7 +226,7 @@
     "FinishNpc": "suppression node",
     "Expansion": "Heavensward",
     "JournalGenre": {
-      "Id": 122,
+      "Id": 123,
       "JournalCategory": {
         "Id": 67,
         "Name": "Azys Lla Sidequests"
@@ -263,7 +238,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 59,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -308,7 +283,7 @@
     "FinishNpc": "research node",
     "Expansion": "Heavensward",
     "JournalGenre": {
-      "Id": 122,
+      "Id": 123,
       "JournalCategory": {
         "Id": 67,
         "Name": "Azys Lla Sidequests"
@@ -320,7 +295,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 59,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -371,7 +346,7 @@
     "FinishNpc": "life support node",
     "Expansion": "Heavensward",
     "JournalGenre": {
-      "Id": 122,
+      "Id": 123,
       "JournalCategory": {
         "Id": 67,
         "Name": "Azys Lla Sidequests"
@@ -383,7 +358,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 59,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -434,7 +409,7 @@
     "FinishNpc": "tracking node",
     "Expansion": "Heavensward",
     "JournalGenre": {
-      "Id": 122,
+      "Id": 123,
       "JournalCategory": {
         "Id": 67,
         "Name": "Azys Lla Sidequests"
@@ -446,7 +421,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 59,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -516,7 +491,7 @@
     "FinishNpc": "expulsion node",
     "Expansion": "Heavensward",
     "JournalGenre": {
-      "Id": 122,
+      "Id": 123,
       "JournalCategory": {
         "Id": 67,
         "Name": "Azys Lla Sidequests"
@@ -528,7 +503,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 59,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -573,7 +548,7 @@
     "FinishNpc": "logistics node",
     "Expansion": "Heavensward",
     "JournalGenre": {
-      "Id": 122,
+      "Id": 123,
       "JournalCategory": {
         "Id": 67,
         "Name": "Azys Lla Sidequests"
@@ -585,7 +560,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 59,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -655,7 +630,7 @@
     "FinishNpc": "auditing node",
     "Expansion": "Heavensward",
     "JournalGenre": {
-      "Id": 122,
+      "Id": 123,
       "JournalCategory": {
         "Id": 67,
         "Name": "Azys Lla Sidequests"
@@ -667,7 +642,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 59,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -712,7 +687,7 @@
     "FinishNpc": "assembly node",
     "Expansion": "Heavensward",
     "JournalGenre": {
-      "Id": 122,
+      "Id": 123,
       "JournalCategory": {
         "Id": 67,
         "Name": "Azys Lla Sidequests"
@@ -724,7 +699,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 59,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -794,7 +769,7 @@
     "FinishNpc": "restrainment node",
     "Expansion": "Heavensward",
     "JournalGenre": {
-      "Id": 122,
+      "Id": 123,
       "JournalCategory": {
         "Id": 67,
         "Name": "Azys Lla Sidequests"
@@ -806,7 +781,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 59,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -851,7 +826,7 @@
     "FinishNpc": "administrative node",
     "Expansion": "Heavensward",
     "JournalGenre": {
-      "Id": 122,
+      "Id": 123,
       "JournalCategory": {
         "Id": 67,
         "Name": "Azys Lla Sidequests"
@@ -863,7 +838,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 59,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
@@ -933,7 +908,7 @@
     "FinishNpc": "enhancement node",
     "Expansion": "Heavensward",
     "JournalGenre": {
-      "Id": 122,
+      "Id": 123,
       "JournalCategory": {
         "Id": 67,
         "Name": "Azys Lla Sidequests"
@@ -945,7 +920,7 @@
     "EventIcon": 1,
     "Icon": 0,
     "JobLevel": 59,
-    "ClassJobCategory": "Disciples of War or Magic",
+    "ClassJobCategory": "Any Disciple of War or Magic (excluding limited jobs)",
     "BeastTribeRequirements": {
       "BeastTribeName": "",
       "BeastTribeRank": "None"
