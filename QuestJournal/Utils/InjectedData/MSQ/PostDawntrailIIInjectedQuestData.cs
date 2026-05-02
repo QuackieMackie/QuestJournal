@@ -13,5 +13,11 @@ public class PostDawntrailIIInjectedQuestData : IInjectedQuestData
 
         // Where We Call Home
         injections.AddInstance(70969, 20106, "Hell on Rails", 4);
+        
+        // Two Worlds Entwined
+        injections.AddInstance(71007, 104,  "The Clyteum", 2);
+        
+        // A Grave Presentiment
+        injections.AddInstance(71008, 20108,  "The Unmaking", 4);
     }
 }
