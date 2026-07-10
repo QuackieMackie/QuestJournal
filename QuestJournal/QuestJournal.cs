@@ -65,6 +65,28 @@ public sealed class QuestJournal : IDalamudPlugin
         openQuestWindows.Clear();
     }
 
+    private void PruneClosedQuestWindows()
+    {
+        List<uint>? toRemove = null;
+        foreach (var (questId, questWindow) in openQuestWindows)
+        {
+            if (questWindow.IsOpen) continue;
+
+            toRemove ??= new List<uint>();
+            toRemove.Add(questId);
+        }
+
+        if (toRemove == null) return;
+
+        foreach (var questId in toRemove)
+        {
+            var questWindow = openQuestWindows[questId];
+            WindowSystem.RemoveWindow(questWindow);
+            questWindow.Dispose();
+            openQuestWindows.Remove(questId);
+        }
+    }
+
     public Configuration Configuration { get; init; }
     private MainWindow MainWindow { get; init; }
 
@@ -81,13 +103,14 @@ public sealed class QuestJournal : IDalamudPlugin
             window.Dispose();
         }
 
-        WindowSystem.RemoveAllWindows();  
+        WindowSystem.RemoveAllWindows();
         MainWindow.Dispose();
         CommandHandler.Dispose();
     }
 
     private void DrawUi()
     {
+        PruneClosedQuestWindows();
         WindowSystem.Draw();
     }
 
