@@ -247,12 +247,9 @@ public class QuestFetcherUtils(IDataManager dataManager, IPluginLog log)
             if (currentItemName == null)
                 continue;
 
-            var matchedItem = itemSheet?.FirstOrDefault(item => item.Name.ExtractText() == currentItemName);
-            var matchedItemId = matchedItem?.RowId ?? 0;
-
             catalysts.Add(new CatalystReward
             {
-                ItemId = matchedItemId,
+                ItemId = itemRef.RowId,
                 ItemName = currentItemName,
                 Count = itemCount
             });
