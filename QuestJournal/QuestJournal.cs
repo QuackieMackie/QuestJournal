@@ -73,6 +73,9 @@ public sealed class QuestJournal : IDalamudPlugin
 
     public void Dispose()
     {
+        Service.PluginInterface.UiBuilder.Draw -= DrawUi;
+        Service.PluginInterface.UiBuilder.OpenMainUi -= OpenMainWindow;
+
         foreach (var window in openQuestWindows.Values)
         {
             window.Dispose();
