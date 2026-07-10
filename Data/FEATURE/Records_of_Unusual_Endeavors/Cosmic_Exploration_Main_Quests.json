@@ -330,12 +330,14 @@
     "NextQuestIds": [
       70986,
       70987,
-      70989
+      70989,
+      71019
     ],
     "NextQuestTitles": [
       "A Manager\u0027s Prudence",
       "Terror along the Tracks",
-      "An Interstellar Field Trip"
+      "An Interstellar Field Trip",
+      "The Forests of Paradise"
     ],
     "StarterNpc": "Searchingway",
     "StarterNpcLocation": {
@@ -371,6 +373,197 @@
     "Rewards": {
       "Exp": 855,
       "Gil": 276,
+      "Catalysts": [],
+      "Items": [],
+      "OptionalItems": [],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 71019,
+    "QuestTitle": "The Forests of Paradise",
+    "PreviousQuestIds": [
+      70985
+    ],
+    "PreviousQuestTitles": [
+      "Memory\u0027s Orbit"
+    ],
+    "NextQuestIds": [
+      71020
+    ],
+    "NextQuestTitles": [
+      "The Songs of Distant Trees"
+    ],
+    "StarterNpc": "Searchingway",
+    "StarterNpcLocation": {
+      "RowId": 12191405,
+      "X": -214.016,
+      "Y": 0.422476,
+      "Z": 67.4384,
+      "Yaw": 0.687471,
+      "Radius": 1,
+      "MapId": 1160,
+      "TerritoryId": 1310
+    },
+    "FinishNpc": "Searchingway",
+    "Expansion": "Endwalker",
+    "JournalGenre": {
+      "Id": 109,
+      "JournalCategory": {
+        "Id": 57,
+        "Name": "Records of Unusual Endeavors"
+      },
+      "Name": "Cosmic Exploration Main Quests"
+    },
+    "SortKey": 401,
+    "IsRepeatable": false,
+    "EventIcon": 8,
+    "Icon": 101487,
+    "JobLevel": 10,
+    "ClassJobCategory": "Disciples of the Land or Hand",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 855,
+      "Gil": 270,
+      "Catalysts": [],
+      "Items": [],
+      "OptionalItems": [],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 71020,
+    "QuestTitle": "The Songs of Distant Trees",
+    "PreviousQuestIds": [
+      71019
+    ],
+    "PreviousQuestTitles": [
+      "The Forests of Paradise"
+    ],
+    "NextQuestIds": [
+      71021,
+      71022,
+      71024,
+      71025
+    ],
+    "NextQuestTitles": [
+      "His Gift, His Way",
+      "A Manager\u0027s Foresight",
+      "Despite Our Rest Efforts",
+      "Another Interstellar Field Trip"
+    ],
+    "StarterNpc": "Searchingway",
+    "StarterNpcLocation": {
+      "RowId": 12565755,
+      "X": 363.332,
+      "Y": 204.139,
+      "Z": 397.851,
+      "Yaw": -2.56531,
+      "Radius": 1,
+      "MapId": 1246,
+      "TerritoryId": 1319
+    },
+    "FinishNpc": "Searchingway",
+    "Expansion": "Endwalker",
+    "JournalGenre": {
+      "Id": 109,
+      "JournalCategory": {
+        "Id": 57,
+        "Name": "Records of Unusual Endeavors"
+      },
+      "Name": "Cosmic Exploration Main Quests"
+    },
+    "SortKey": 402,
+    "IsRepeatable": false,
+    "EventIcon": 8,
+    "Icon": 101488,
+    "JobLevel": 10,
+    "ClassJobCategory": "Disciples of the Land or Hand",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 855,
+      "Gil": 309,
+      "Catalysts": [],
+      "Items": [
+        {
+          "ItemId": 52282,
+          "ItemName": "Budvi",
+          "Count": 1
+        }
+      ],
+      "OptionalItems": [],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 71021,
+    "QuestTitle": "His Gift, His Way",
+    "PreviousQuestIds": [
+      71020
+    ],
+    "PreviousQuestTitles": [
+      "The Songs of Distant Trees"
+    ],
+    "NextQuestIds": [],
+    "NextQuestTitles": [],
+    "StarterNpc": "Searchingway",
+    "StarterNpcLocation": {
+      "RowId": 12566676,
+      "X": 363.332,
+      "Y": 204.139,
+      "Z": 397.851,
+      "Yaw": -2.56531,
+      "Radius": 1,
+      "MapId": 1266,
+      "TerritoryId": 1319
+    },
+    "FinishNpc": "Namingway",
+    "Expansion": "Endwalker",
+    "JournalGenre": {
+      "Id": 109,
+      "JournalCategory": {
+        "Id": 57,
+        "Name": "Records of Unusual Endeavors"
+      },
+      "Name": "Cosmic Exploration Main Quests"
+    },
+    "SortKey": 403,
+    "IsRepeatable": false,
+    "EventIcon": 8,
+    "Icon": 101489,
+    "JobLevel": 90,
+    "ClassJobCategory": "All classes and jobs (excluding limited jobs)",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 248640,
+      "Gil": 2318,
       "Catalysts": [],
       "Items": [],
       "OptionalItems": [],

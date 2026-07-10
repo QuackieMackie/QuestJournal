@@ -1164,6 +1164,143 @@
     }
   },
   {
+    "QuestId": 70996,
+    "QuestTitle": "Taco Time",
+    "PreviousQuestIds": [
+      70909,
+      67631
+    ],
+    "PreviousQuestTitles": [
+      "The Promise of Tomorrow",
+      "Inscrutable Tastes"
+    ],
+    "NextQuestIds": [
+      70997
+    ],
+    "NextQuestTitles": [
+      "A Dream Realized"
+    ],
+    "StarterNpc": "Hhuki",
+    "StarterNpcLocation": {
+      "RowId": 12463182,
+      "X": 16.1324,
+      "Y": -10,
+      "Z": 58.7993,
+      "Yaw": -2.59206,
+      "Radius": 1,
+      "MapId": 855,
+      "TerritoryId": 1185
+    },
+    "FinishNpc": "Tiisol Ja",
+    "Expansion": "Dawntrail",
+    "JournalGenre": {
+      "Id": 148,
+      "JournalCategory": {
+        "Id": 83,
+        "Name": "Yok Tural Sidequests"
+      },
+      "Name": "Tuliyollal Sidequests"
+    },
+    "SortKey": 20020,
+    "IsRepeatable": false,
+    "EventIcon": 8,
+    "Icon": 0,
+    "JobLevel": 90,
+    "ClassJobCategory": "Disciples of the Land or Hand",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 248640,
+      "Gil": 872,
+      "Catalysts": [],
+      "Items": [
+        {
+          "ItemId": 44091,
+          "ItemName": "Rroneek Steak",
+          "Count": 3
+        },
+        {
+          "ItemId": 44103,
+          "ItemName": "Stuffed Peppers",
+          "Count": 3
+        }
+      ],
+      "OptionalItems": [],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 70997,
+    "QuestTitle": "A Dream Realized",
+    "PreviousQuestIds": [
+      70996
+    ],
+    "PreviousQuestTitles": [
+      "Taco Time"
+    ],
+    "NextQuestIds": [],
+    "NextQuestTitles": [],
+    "StarterNpc": "Tiisol Ja",
+    "StarterNpcLocation": {
+      "RowId": 12314748,
+      "X": 88.4894,
+      "Y": -14,
+      "Z": 56.6943,
+      "Yaw": 2.3594,
+      "Radius": 1,
+      "MapId": 855,
+      "TerritoryId": 1185
+    },
+    "FinishNpc": "Tiisol Ja",
+    "Expansion": "Dawntrail",
+    "JournalGenre": {
+      "Id": 148,
+      "JournalCategory": {
+        "Id": 83,
+        "Name": "Yok Tural Sidequests"
+      },
+      "Name": "Tuliyollal Sidequests"
+    },
+    "SortKey": 20021,
+    "IsRepeatable": false,
+    "EventIcon": 8,
+    "Icon": 0,
+    "JobLevel": 90,
+    "ClassJobCategory": "Disciples of the Land or Hand",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 248640,
+      "Gil": 2717,
+      "Catalysts": [],
+      "Items": [
+        {
+          "ItemId": 52294,
+          "ItemName": "Ballroom Etiquette - Trial by Taco",
+          "Count": 1
+        }
+      ],
+      "OptionalItems": [],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
     "QuestId": 71005,
     "QuestTitle": "The Wing Spirit Cometh",
     "PreviousQuestIds": [

@@ -506,8 +506,12 @@
       "A Manager\u0027s Prudence",
       "Terror along the Tracks"
     ],
-    "NextQuestIds": [],
-    "NextQuestTitles": [],
+    "NextQuestIds": [
+      71022
+    ],
+    "NextQuestTitles": [
+      "A Manager\u0027s Foresight"
+    ],
     "StarterNpc": "Mumukko",
     "StarterNpcLocation": {
       "RowId": 12239591,
@@ -565,8 +569,12 @@
       "Memory\u0027s Orbit",
       "The Meeting of Minds"
     ],
-    "NextQuestIds": [],
-    "NextQuestTitles": [],
+    "NextQuestIds": [
+      71025
+    ],
+    "NextQuestTitles": [
+      "Another Interstellar Field Trip"
+    ],
     "StarterNpc": "Theorizingway",
     "StarterNpcLocation": {
       "RowId": 12247755,
@@ -601,6 +609,254 @@
     "Rewards": {
       "Exp": 855,
       "Gil": 238,
+      "Catalysts": [],
+      "Items": [],
+      "OptionalItems": [],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 71022,
+    "QuestTitle": "A Manager\u0027s Foresight",
+    "PreviousQuestIds": [
+      71020,
+      70988
+    ],
+    "PreviousQuestTitles": [
+      "The Songs of Distant Trees",
+      "A Manager\u0027s Power"
+    ],
+    "NextQuestIds": [
+      71023
+    ],
+    "NextQuestTitles": [
+      "A Manager\u0027s Fulfillment"
+    ],
+    "StarterNpc": "Mumukko",
+    "StarterNpcLocation": {
+      "RowId": 12565365,
+      "X": 282.918,
+      "Y": 205.642,
+      "Z": 353.536,
+      "Yaw": -0.175642,
+      "Radius": 1,
+      "MapId": 1266,
+      "TerritoryId": 1319
+    },
+    "FinishNpc": "Mumukko",
+    "Expansion": "Endwalker",
+    "JournalGenre": {
+      "Id": 110,
+      "JournalCategory": {
+        "Id": 57,
+        "Name": "Records of Unusual Endeavors"
+      },
+      "Name": "Cosmic Exploration Sidequests"
+    },
+    "SortKey": 501,
+    "IsRepeatable": false,
+    "EventIcon": 1,
+    "Icon": 101490,
+    "JobLevel": 10,
+    "ClassJobCategory": "Disciples of the Land or Hand",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 855,
+      "Gil": 231,
+      "Catalysts": [],
+      "Items": [],
+      "OptionalItems": [],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 71023,
+    "QuestTitle": "A Manager\u0027s Fulfillment",
+    "PreviousQuestIds": [
+      71022
+    ],
+    "PreviousQuestTitles": [
+      "A Manager\u0027s Foresight"
+    ],
+    "NextQuestIds": [],
+    "NextQuestTitles": [],
+    "StarterNpc": "Mumukko",
+    "StarterNpcLocation": {
+      "RowId": 12565365,
+      "X": 282.918,
+      "Y": 205.642,
+      "Z": 353.536,
+      "Yaw": -0.175642,
+      "Radius": 1,
+      "MapId": 1266,
+      "TerritoryId": 1319
+    },
+    "FinishNpc": "Mumukko",
+    "Expansion": "Endwalker",
+    "JournalGenre": {
+      "Id": 110,
+      "JournalCategory": {
+        "Id": 57,
+        "Name": "Records of Unusual Endeavors"
+      },
+      "Name": "Cosmic Exploration Sidequests"
+    },
+    "SortKey": 502,
+    "IsRepeatable": false,
+    "EventIcon": 1,
+    "Icon": 0,
+    "JobLevel": 10,
+    "ClassJobCategory": "Disciples of the Land or Hand",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 855,
+      "Gil": 257,
+      "Catalysts": [],
+      "Items": [
+        {
+          "ItemId": 51275,
+          "ItemName": "Galactic Way Miniature",
+          "Count": 1
+        }
+      ],
+      "OptionalItems": [],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 71024,
+    "QuestTitle": "Despite Our Rest Efforts",
+    "PreviousQuestIds": [
+      71020
+    ],
+    "PreviousQuestTitles": [
+      "The Songs of Distant Trees"
+    ],
+    "NextQuestIds": [],
+    "NextQuestTitles": [],
+    "StarterNpc": "lively Loporrit",
+    "StarterNpcLocation": {
+      "RowId": 12565402,
+      "X": 301.015,
+      "Y": 205.768,
+      "Z": 434.989,
+      "Yaw": 0.232104,
+      "Radius": 1,
+      "MapId": 1266,
+      "TerritoryId": 1319
+    },
+    "FinishNpc": "lively Loporrit",
+    "Expansion": "Endwalker",
+    "JournalGenre": {
+      "Id": 110,
+      "JournalCategory": {
+        "Id": 57,
+        "Name": "Records of Unusual Endeavors"
+      },
+      "Name": "Cosmic Exploration Sidequests"
+    },
+    "SortKey": 503,
+    "IsRepeatable": false,
+    "EventIcon": 1,
+    "Icon": 0,
+    "JobLevel": 10,
+    "ClassJobCategory": "Disciples of the Land or Hand",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 855,
+      "Gil": 212,
+      "Catalysts": [],
+      "Items": [
+        {
+          "ItemId": 48095,
+          "ItemName": "Big Bang Ticket (Auxesia)",
+          "Count": 1
+        }
+      ],
+      "OptionalItems": [],
+      "GeneralActions": [],
+      "InstanceContentUnlock": [],
+      "ReputationReward": {
+        "ReputationId": 0,
+        "ReputationName": "",
+        "Count": 0
+      }
+    }
+  },
+  {
+    "QuestId": 71025,
+    "QuestTitle": "Another Interstellar Field Trip",
+    "PreviousQuestIds": [
+      71020,
+      70989
+    ],
+    "PreviousQuestTitles": [
+      "The Songs of Distant Trees",
+      "An Interstellar Field Trip"
+    ],
+    "NextQuestIds": [],
+    "NextQuestTitles": [],
+    "StarterNpc": "Theorizingway",
+    "StarterNpcLocation": {
+      "RowId": 12565407,
+      "X": 303.303,
+      "Y": 205.771,
+      "Z": 327.169,
+      "Yaw": 0.115731,
+      "Radius": 1,
+      "MapId": 1266,
+      "TerritoryId": 1319
+    },
+    "FinishNpc": "Theorizingway",
+    "Expansion": "Endwalker",
+    "JournalGenre": {
+      "Id": 110,
+      "JournalCategory": {
+        "Id": 57,
+        "Name": "Records of Unusual Endeavors"
+      },
+      "Name": "Cosmic Exploration Sidequests"
+    },
+    "SortKey": 504,
+    "IsRepeatable": false,
+    "EventIcon": 1,
+    "Icon": 101491,
+    "JobLevel": 10,
+    "ClassJobCategory": "Disciples of the Land or Hand",
+    "BeastTribeRequirements": {
+      "BeastTribeName": "",
+      "BeastTribeRank": "None"
+    },
+    "Rewards": {
+      "Exp": 855,
+      "Gil": 225,
       "Catalysts": [],
       "Items": [],
       "OptionalItems": [],
