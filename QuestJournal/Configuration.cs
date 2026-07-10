@@ -26,6 +26,8 @@ public class Configuration : IPluginConfiguration
         StartArea = "Gridania";
         GrandCompany = "Immortal Flames";
         StarterClass = "Gladiator";
+        CensorStarterLocations = false;
+        MarkCompletedRepeatableQuests = false;
         DeveloperMode = false;
     }
 }
